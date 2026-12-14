@@ -6,8 +6,8 @@
 <title>Boom Box – Support</title>
 <link rel="icon" href="icon.png">
 <style>
-:root{--bg:#fffaf4;--fg:#2a1f29;--muted:#6b5f69;--accent:#d81c23;--card:#ffffff;--line:#efe2d6}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1519;--fg:#f6ece4;--muted:#b9aab3;--accent:#ff4a4a;--card:#251d22;--line:#3a2e35}}
+:root{--bg:#f4f8fa;--fg:#14232a;--muted:#56686f;--accent:#0f7f9c;--card:#ffffff;--line:#dbe6ea}
+@media (prefers-color-scheme:dark){:root{--bg:#10181b;--fg:#e8f2f5;--muted:#9fb3ba;--accent:#3ccbdd;--card:#182328;--line:#2a3a40}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
@@ -38,7 +38,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Ein Sender spielt nicht ab.</h2>
 <p>Manche Sender nutzen Formate, die SoundTouch nicht unterstützt. Probiere eine andere Version des Senders (z. B. MP3 statt AAC) aus der Suchliste.</p>
 <h2>Funktionieren die Tasten am Lautsprecher?</h2>
-<p>Ja, mit der kostenlosen <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. Sie läuft als Docker-Container auf einem Gerät, das immer an ist (z. B. Synology oder Raspberry Pi). Die App findet sie automatisch, und die 6 Presets der App liegen dann auch auf den Tasten. Anleitung auf GitHub.</p>
+<p>Ja, mit der kostenlosen <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. Sie läuft als Docker-Container auf einem Gerät, das immer an ist (z. B. Synology oder Raspberry Pi). Die App findet sie automatisch, und die 6 Presets der App liegen dann auch auf den Tasten. Anleitung auf GitHub. Alternativ gibt es das kostenlose Projekt <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, das direkt auf dem Lautsprecher installiert wird.</p>
+<h2>Kann mich Boom Box wecken?</h2>
+<p>Ja. Mit der Boom Box Bridge tippst du in der App auf der Startseite auf den Wecker und wählst Uhrzeit, Tage, Lautsprecher und Preset. Die Bridge schaltet den Lautsprecher zur Weckzeit ein, auch wenn dein iPhone aus ist. Ohne Bridge geht es mit einer Automation in der App Kurzbefehle.</p>
 <h2>Welche Lautsprecher werden unterstützt?</h2>
 <p>SoundTouch-Lautsprecher wie SoundTouch 10, 20 und 30. Funktionen können je nach Modell und Firmware variieren.</p>
 <div class="card"><h2>Kontakt</h2><p>Fragen, Fehler oder Ideen? Schreib an <a href="mailto:boom.box@gmx.ch">boom.box@gmx.ch</a>.<br>Ich antworte in der Regel innert weniger Tage.</p></div>
@@ -50,7 +52,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Une station ne se lance pas.</h2>
 <p>Certaines stations utilisent des formats non pris en charge par SoundTouch. Essaie une autre version de la station (p. ex. MP3 au lieu d&#x27;AAC) dans la liste.</p>
 <h2>Les boutons de l&#x27;enceinte fonctionnent-ils ?</h2>
-<p>Oui, avec la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuite. Elle tourne en conteneur Docker sur un appareil toujours allumé (p. ex. Synology ou Raspberry Pi). L'app la trouve automatiquement et les 6 préréglages de l'app sont alors aussi sur les boutons. Instructions sur GitHub.</p>
+<p>Oui, avec la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuite. Elle tourne en conteneur Docker sur un appareil toujours allumé (p. ex. Synology ou Raspberry Pi). L'app la trouve automatiquement et les 6 préréglages de l'app sont alors aussi sur les boutons. Instructions sur GitHub. Autre option gratuite : <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installé directement sur l&#x27;enceinte.</p>
+<h2>Boom Box peut-elle me réveiller ?</h2>
+<p>Oui. Avec la Boom Box Bridge, touche le réveil sur l&#x27;écran d&#x27;accueil de l&#x27;app et choisis l&#x27;heure, les jours, l&#x27;enceinte et le favori. La bridge allume l&#x27;enceinte à l&#x27;heure du réveil, même si ton iPhone est éteint. Sans bridge, une automatisation dans l&#x27;app Raccourcis fait l&#x27;affaire.</p>
 <h2>Quelles enceintes sont prises en charge ?</h2>
 <p>Les enceintes SoundTouch comme SoundTouch 10, 20 et 30. Les fonctions peuvent varier selon le modèle et le firmware.</p>
 <div class="card"><h2>Contact</h2><p>Questions, bugs ou idées ? Écris à <a href="mailto:boom.box@gmx.ch">boom.box@gmx.ch</a>.<br>Je réponds en général en quelques jours.</p></div>
@@ -62,7 +66,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Una stazione non parte.</h2>
 <p>Alcune stazioni usano formati non supportati da SoundTouch. Prova un&#x27;altra versione della stazione (ad es. MP3 invece di AAC) nella lista.</p>
 <h2>I tasti sull&#x27;altoparlante funzionano?</h2>
-<p>Sì, con la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuita. Gira come container Docker su un dispositivo sempre acceso (ad es. Synology o Raspberry Pi). L'app la trova automaticamente e i 6 preset dell'app sono anche sui tasti. Istruzioni su GitHub.</p>
+<p>Sì, con la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuita. Gira come container Docker su un dispositivo sempre acceso (ad es. Synology o Raspberry Pi). L'app la trova automaticamente e i 6 preset dell'app sono anche sui tasti. Istruzioni su GitHub. In alternativa c&#x27;è il progetto gratuito <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installato direttamente sull&#x27;altoparlante.</p>
+<h2>Boom Box può svegliarmi?</h2>
+<p>Sì. Con la Boom Box Bridge tocca la sveglia nella schermata iniziale dell&#x27;app e scegli ora, giorni, altoparlante e preset. La bridge accende l&#x27;altoparlante all&#x27;ora della sveglia, anche con l&#x27;iPhone spento. Senza bridge funziona con un&#x27;automazione nell&#x27;app Comandi rapidi.</p>
 <h2>Quali altoparlanti sono supportati?</h2>
 <p>Altoparlanti SoundTouch come SoundTouch 10, 20 e 30. Le funzioni possono variare secondo modello e firmware.</p>
 <div class="card"><h2>Contatto</h2><p>Domande, errori o idee? Scrivi a <a href="mailto:boom.box@gmx.ch">boom.box@gmx.ch</a>.<br>Di solito rispondo entro pochi giorni.</p></div>
@@ -74,7 +80,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>A station won&#x27;t play.</h2>
 <p>Some stations use formats SoundTouch can&#x27;t play. Try another version of the station (e.g. MP3 instead of AAC) from the list.</p>
 <h2>Do the buttons on the speaker work?</h2>
-<p>Yes, with the free <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. It runs as a Docker container on an always-on device (e.g. a Synology or Raspberry Pi). The app finds it automatically, and the 6 presets in the app are then on the buttons too. Instructions on GitHub.</p>
+<p>Yes, with the free <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. It runs as a Docker container on an always-on device (e.g. a Synology or Raspberry Pi). The app finds it automatically, and the 6 presets in the app are then on the buttons too. Instructions on GitHub. Another free option is <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installed directly on the speaker.</p>
+<h2>Can Boom Box wake me up?</h2>
+<p>Yes. With the Boom Box Bridge, tap the alarm clock on the app&#x27;s start screen and choose time, days, speaker and preset. The bridge switches the speaker on at wake-up time, even when your iPhone is off. Without the bridge, an automation in the Shortcuts app does the job.</p>
 <h2>Which speakers are supported?</h2>
 <p>SoundTouch speakers such as SoundTouch 10, 20 and 30. Features may vary by model and firmware.</p>
 <div class="card"><h2>Contact</h2><p>Questions, bugs or ideas? Write to <a href="mailto:boom.box@gmx.ch">boom.box@gmx.ch</a>.<br>I usually reply within a few days.</p></div>
