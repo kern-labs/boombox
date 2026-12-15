@@ -38,7 +38,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Ein Sender spielt nicht ab.</h2>
 <p>Manche Sender nutzen Formate, die SoundTouch nicht unterstützt. Probiere eine andere Version des Senders (z. B. MP3 statt AAC) aus der Suchliste.</p>
 <h2>Funktionieren die Tasten am Lautsprecher?</h2>
-<p>Ja, mit der kostenlosen <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. Sie läuft als Docker-Container auf einem Gerät, das immer an ist (z. B. Synology oder Raspberry Pi). Die App findet sie automatisch, und die 6 Presets der App liegen dann auch auf den Tasten. Anleitung auf GitHub. Alternativ gibt es das kostenlose Projekt <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, das direkt auf dem Lautsprecher installiert wird.</p>
+<p>Ja, mit der kostenlosen <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. Sie läuft als Docker-Container auf einem Gerät, das immer an ist (z. B. Synology oder Raspberry Pi). Die App findet sie automatisch, und die 6 Presets der App liegen dann auch auf den Tasten. Anleitung auf GitHub.</p>
+<h2>Kann ich die Bridge in einer Cloud installieren?</h2>
+<p>Nein. Die Bridge muss im selben Heimnetz laufen wie die Lautsprecher, weil sie direkt mit ihnen spricht. Ein Server im Internet sieht deine Lautsprecher nicht, ausser man öffnet Ports im Router, und davon raten wir aus Sicherheitsgründen ab. Gut geeignet sind eine NAS (z. B. Synology), ein Raspberry Pi (etwa CHF 60–100 mit Zubehör), ein Mini-PC oder ein Home-Assistant-Gerät, das ohnehin läuft.</p>
 <h2>Kann mich Boom Box wecken?</h2>
 <p>Ja. Mit der Boom Box Bridge tippst du in der App auf der Startseite auf den Wecker und wählst Uhrzeit, Tage, Lautsprecher und Preset. Die Bridge schaltet den Lautsprecher zur Weckzeit ein, auch wenn dein iPhone aus ist. Ohne Bridge geht es mit einer Automation in der App Kurzbefehle.</p>
 <h2>Welche Lautsprecher werden unterstützt?</h2>
@@ -52,7 +54,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Une station ne se lance pas.</h2>
 <p>Certaines stations utilisent des formats non pris en charge par SoundTouch. Essaie une autre version de la station (p. ex. MP3 au lieu d&#x27;AAC) dans la liste.</p>
 <h2>Les boutons de l&#x27;enceinte fonctionnent-ils ?</h2>
-<p>Oui, avec la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuite. Elle tourne en conteneur Docker sur un appareil toujours allumé (p. ex. Synology ou Raspberry Pi). L'app la trouve automatiquement et les 6 préréglages de l'app sont alors aussi sur les boutons. Instructions sur GitHub. Autre option gratuite : <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installé directement sur l&#x27;enceinte.</p>
+<p>Oui, avec la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuite. Elle tourne en conteneur Docker sur un appareil toujours allumé (p. ex. Synology ou Raspberry Pi). L'app la trouve automatiquement et les 6 préréglages de l'app sont alors aussi sur les boutons. Instructions sur GitHub.</p>
+<h2>Puis-je installer la bridge dans un cloud ?</h2>
+<p>Non. La bridge doit tourner sur le même réseau domestique que les enceintes, car elle leur parle directement. Un serveur sur Internet ne voit pas tes enceintes, sauf en ouvrant des ports sur le routeur, ce que nous déconseillons pour des raisons de sécurité. Conviennent bien : un NAS (p. ex. Synology), un Raspberry Pi (environ CHF 60–100 avec accessoires), un mini-PC ou un appareil Home Assistant déjà en service.</p>
 <h2>Boom Box peut-elle me réveiller ?</h2>
 <p>Oui. Avec la Boom Box Bridge, touche le réveil sur l&#x27;écran d&#x27;accueil de l&#x27;app et choisis l&#x27;heure, les jours, l&#x27;enceinte et le favori. La bridge allume l&#x27;enceinte à l&#x27;heure du réveil, même si ton iPhone est éteint. Sans bridge, une automatisation dans l&#x27;app Raccourcis fait l&#x27;affaire.</p>
 <h2>Quelles enceintes sont prises en charge ?</h2>
@@ -66,7 +70,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>Una stazione non parte.</h2>
 <p>Alcune stazioni usano formati non supportati da SoundTouch. Prova un&#x27;altra versione della stazione (ad es. MP3 invece di AAC) nella lista.</p>
 <h2>I tasti sull&#x27;altoparlante funzionano?</h2>
-<p>Sì, con la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuita. Gira come container Docker su un dispositivo sempre acceso (ad es. Synology o Raspberry Pi). L'app la trova automaticamente e i 6 preset dell'app sono anche sui tasti. Istruzioni su GitHub. In alternativa c&#x27;è il progetto gratuito <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installato direttamente sull&#x27;altoparlante.</p>
+<p>Sì, con la <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a> gratuita. Gira come container Docker su un dispositivo sempre acceso (ad es. Synology o Raspberry Pi). L'app la trova automaticamente e i 6 preset dell'app sono anche sui tasti. Istruzioni su GitHub.</p>
+<h2>Posso installare la bridge in un cloud?</h2>
+<p>No. La bridge deve funzionare nella stessa rete di casa degli altoparlanti, perché comunica direttamente con loro. Un server su Internet non vede i tuoi altoparlanti, a meno di aprire porte nel router, cosa che sconsigliamo per motivi di sicurezza. Vanno bene un NAS (ad es. Synology), un Raspberry Pi (circa CHF 60–100 con accessori), un mini-PC o un dispositivo Home Assistant già in funzione.</p>
 <h2>Boom Box può svegliarmi?</h2>
 <p>Sì. Con la Boom Box Bridge tocca la sveglia nella schermata iniziale dell&#x27;app e scegli ora, giorni, altoparlante e preset. La bridge accende l&#x27;altoparlante all&#x27;ora della sveglia, anche con l&#x27;iPhone spento. Senza bridge funziona con un&#x27;automazione nell&#x27;app Comandi rapidi.</p>
 <h2>Quali altoparlanti sono supportati?</h2>
@@ -80,7 +86,9 @@ footer{margin-top:40px;color:var(--muted);font-size:.85rem}
 <h2>A station won&#x27;t play.</h2>
 <p>Some stations use formats SoundTouch can&#x27;t play. Try another version of the station (e.g. MP3 instead of AAC) from the list.</p>
 <h2>Do the buttons on the speaker work?</h2>
-<p>Yes, with the free <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. It runs as a Docker container on an always-on device (e.g. a Synology or Raspberry Pi). The app finds it automatically, and the 6 presets in the app are then on the buttons too. Instructions on GitHub. Another free option is <a href="https://github.com/JRpersonal/streborn">SoundTouch Reborn</a>, installed directly on the speaker.</p>
+<p>Yes, with the free <a href="https://github.com/kern-labs/boombox-bridge">Boom Box Bridge</a>. It runs as a Docker container on an always-on device (e.g. a Synology or Raspberry Pi). The app finds it automatically, and the 6 presets in the app are then on the buttons too. Instructions on GitHub.</p>
+<h2>Can I run the bridge in a cloud?</h2>
+<p>No. The bridge must run in the same home network as the speakers, because it talks to them directly. A server on the internet cannot see your speakers unless you open ports on your router, which we advise against for security reasons. Good choices are a NAS (e.g. Synology), a Raspberry Pi (about CHF 60–100 with accessories), a mini PC or a Home Assistant device that is already running.</p>
 <h2>Can Boom Box wake me up?</h2>
 <p>Yes. With the Boom Box Bridge, tap the alarm clock on the app&#x27;s start screen and choose time, days, speaker and preset. The bridge switches the speaker on at wake-up time, even when your iPhone is off. Without the bridge, an automation in the Shortcuts app does the job.</p>
 <h2>Which speakers are supported?</h2>
